@@ -59,6 +59,7 @@ build/
 *.ilk
 *.meta
 *.obj
+!linux/tests/sample_diku/*.obj
 *.pch
 *.pdb
 *.pgc
