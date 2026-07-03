@@ -4,6 +4,16 @@ DIKU MUD Area Editor is an application used to create Diku/Magma MUD compatible 
 The interface replicates the experience of a MUD but offers graphical editors for areas, 
 rooms, mobiles, items, scripts, shops and quests. Diku Edit was written using C++ and MFC.
 
+#### Linux port
+
+A cross-platform command-line port lives in [`linux/`](linux/README.md). It supports:
+
+- `.are` (Bastion/Magma unified format)
+- Native Diku split files: `.zon`, `.wld`, `.mob`, `.obj`, `.shp`, `.spe`
+- Conversion between `.are` and native Diku bundles
+
+Build on Linux with CMake (see `linux/README.md`). The Windows MFC GUI remains in the repository root.
+
 #### Screenshots
 
 ![ScreenShot](http://i.imgur.com/JH0jqqR.png)
